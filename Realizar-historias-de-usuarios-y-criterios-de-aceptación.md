@@ -1,1 +1,1 @@
-[HistoriasDeUsuarios](https://github.com/mariajosecoronado/equipo4_dem_ppi2020/files/4950464/HistoriasDeUsuario_CriteriosDeAceptacion.xlsx)
+![Realizar historias de usuarios y criterios de aceptación ](https://github.com/mariajosecoronado/equipo4_dem_ppi2020/files/4950464/HistoriasDeUsuario_CriteriosDeAceptacion.xlsx)[HistoriasDeUsuarios](https://github.com/mariajosecoronado/equipo4_dem_ppi2020/files/4950464/HistoriasDeUsuario_CriteriosDeAceptacion.xlsx)
