@@ -1,0 +1,1 @@
+![Mapa de historia de usuarios](https://user-images.githubusercontent.com/66125408/87995901-5066e280-cab6-11ea-96b4-f6e58b54908c.jpg)
