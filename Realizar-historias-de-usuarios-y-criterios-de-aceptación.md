@@ -1,1 +1,1 @@
-![ historias de usuarios y criterios de aceptación ](https://user-images.githubusercontent.com/66125408/87996798-e56adb00-cab8-11ea-92fe-60141e97f2b1.png)
+![ historias de usuarios y criterios de aceptación ](https://user-images.githubusercontent.com/66125408/88054930-c6556300-cb23-11ea-824b-031789a41276.png)
