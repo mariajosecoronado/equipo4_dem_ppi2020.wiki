@@ -1,0 +1,1 @@
+![Realizar prototipo de baja fidelidad](https://user-images.githubusercontent.com/66125408/88488997-fe5f0a80-cf56-11ea-9e0b-5ff8361de7b2.png)
