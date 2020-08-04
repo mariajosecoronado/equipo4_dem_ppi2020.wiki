@@ -1,1 +1,1 @@
-..
+![Hacer cuadro de objetos aplicando metodología OOUX](https://user-images.githubusercontent.com/66125408/89246509-e596ca80-d5d0-11ea-8962-1f96dcfeb994.jpg)
